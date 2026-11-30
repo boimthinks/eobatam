@@ -1,13 +1,13 @@
 ---
 title: "Susunan Acara Awarding Night Korporasi yang Elegan di Batam"
 description: "Susunan acara awarding night korporasi di Batam, dari durasi segmen, jeda lighting, sampai pembagian piala agar acara tidak berlarut malam."
-publishDate: "2026-11-29"
+publishDate: "2026-11-30"
 author: "Muhammad Zazuli"
 category: "Gala Dinner"
 tags: ["awarding night batam", "malam penghargaan perusahaan", "susunan acara awarding", "gala dinner batam", "eo batam"]
 image: "/images/blog/susunan-acara-awarding-night-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa durasi ideal awarding night untuk perusahaan 300 karyawan?"
     a: "Tiga sampai tiga setengah jam termasuk makan malam, dihitung dari registrasi sampai foto bersama. Untuk 60 sampai 80 penerima penghargaan, sesi panggung sebaiknya tidak lebih dari 75 menit. Sisanya untuk sambutan direksi, hiburan, dan ramah tamah."
