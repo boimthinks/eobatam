@@ -1,13 +1,13 @@
 ---
 title: "Fun Games Pantai Tanpa Basah untuk Gathering Kantor Batam"
 description: "Ide fun games pantai tanpa basah untuk gathering kantor di Batam, dengan rotasi pos, rasio fasilitator, dan antisipasi panas serta pasang surut."
-publishDate: "2026-11-30"
+publishDate: "2026-12-01"
 author: "Muhammad Zazuli"
 category: "Outbound"
 tags: ["fun games pantai batam", "games gathering kantor", "outbound tanpa basah", "team building batam", "eo batam"]
 image: "/images/blog/ide-fun-games-pantai-gathering-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah game pantai tanpa basah cocok untuk peserta usia 50 tahun ke atas?"
     a: "Cocok, asalkan intensitas dan durasi diatur. Pilih game dengan gerakan pendek, sediakan kursi di setiap pos, dan hindari lari di pasir. Fasilitator perlu menanyakan riwayat cedera sebelum acara. Peserta lansia biasanya lebih menikmati game strategi dan trivia daripada tarik tambang."
