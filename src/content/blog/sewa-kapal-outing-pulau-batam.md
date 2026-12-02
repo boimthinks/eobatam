@@ -1,13 +1,13 @@
 ---
 title: "Cara Booking Kapal Pompong untuk Outing Pulau Batam"
 description: "Panduan booking kapal pompong dan speedboat untuk outing pulau di Batam, dari titik keberangkatan, jumlah armada, keselamatan, sampai jadwal pasut."
-publishDate: "2026-12-01"
+publishDate: "2026-12-02"
 author: "Muhammad Zazuli"
 category: "Venue"
 tags: ["sewa kapal outing batam", "kapal pompong batam", "speedboat pulau batam", "outing kantor batam", "eo batam"]
 image: "/images/blog/sewa-kapal-outing-pulau-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa kapasitas satu kapal pompong untuk outing kantor?"
     a: "Pompong yang biasa dipakai untuk outing berkapasitas 12 sampai 20 penumpang, tergantung ukuran dan konfigurasi dek. Speedboat kecil muat 8 sampai 12 orang. Untuk rombongan 100 orang, siapkan minimal enam sampai delapan kapal agar keberangkatan tidak terlalu lama."
