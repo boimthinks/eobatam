@@ -1,13 +1,13 @@
 ---
 title: "Perbedaan Line Array dan Point Source untuk Event Batam"
 description: "Perbandingan sound system line array dan point source untuk event di ballroom dan pantai Batam, dari cakupan suara, rigging, sampai kebutuhan daya."
-publishDate: "2026-12-02"
+publishDate: "2026-12-04"
 author: "Muhammad Zazuli"
 category: "Tips Event"
 tags: ["line array batam", "sound system event batam", "point source ballroom", "audio panggung pantai", "eo batam"]
 image: "/images/blog/sound-system-line-array-event-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Kapan line array lebih tepat daripada point source?"
     a: "Line array unggul ketika jarak dengar jauh dan jumlah penonton besar, misalnya panggung pantai 800 orang atau konser di lapangan terbuka. Untuk ruang ballroom dengan plafon rendah dan peserta kurang dari 300 orang, point source biasanya lebih praktis dan lebih murah."

@@ -43,12 +43,12 @@ Dokumen ini adalah kalender editorial strategis 30 hari untuk produksi konten bl
 | **19** | Panduan Fun Games Pantai Tanpa Basah untuk Karyawan Kantor Usia Majemuk | `ide-fun-games-pantai-gathering-batam` | Outbound | `/layanan/outbound-team-building-batam/` | Draf |
 | **20** | Tata Cara Booking Kapal Pompong dan Speedboat Carter untuk Outing Pulau Terluar Batam | `sewa-kapal-outing-pulau-batam` | Venue | `/layanan/corporate-gathering-batam/` | Draf |
 | **21** | Perbedaan Sistem Sound Line Array vs Point Source untuk Acara Ballroom dan Pantai Batam | `sound-system-line-array-event-batam` | Tips Event | `/layanan/corporate-gathering-batam/` | Draf |
-| **22** | Protokol Keamanan Medis dan Pertolongan Pertama (P3K) pada Aktivitas Outbound di Batam | `protokol-k3-medis-outbound-batam` | Outbound | `/layanan/outbound-team-building-batam/` | Siap Tulis |
-| **23** | Strategi Pengaturan Waktu Rundown Mengantisipasi Pasang Surut Air Laut di Pantai Nongsa | `rundown-outbound-pasang-surut-pantai-nongsa` | Outbound | `/layanan/outbound-team-building-batam/` | Siap Tulis |
-| **24** | Checklist Peralatan Booth Pameran B2B dan Konstruksi Rigging Khusus di Batam | `tips-pembuatan-booth-pameran-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
-| **25** | Cara Menghitung Pajak PBJT Hiburan Musik dan DJ pada Acara Ulang Tahun Perusahaan di Batam | `cara-hitung-pajak-pbjt-hiburan-event-batam` | Tips Event | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
-| **26** | Panduan Memilih MC Profesional Bilingual (Inggris-Indonesia) untuk Event MICE Batam | `tips-memilih-mc-event-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
-| **27** | Konsep Gala Dinner Bertema Kemaritiman Melayu di Resort Tepi Laut Batam | `konsep-gala-dinner-maritim-melayu-batam` | Gala Dinner | `/layanan/gala-dinner-awarding-batam/` | Siap Tulis |
+| **22** | Protokol Keamanan Medis dan Pertolongan Pertama (P3K) pada Aktivitas Outbound di Batam | `protokol-k3-medis-outbound-batam` | Outbound | `/layanan/outbound-team-building-batam/` | Draf |
+| **23** | Strategi Pengaturan Waktu Rundown Mengantisipasi Pasang Surut Air Laut di Pantai Nongsa | `rundown-outbound-pasang-surut-pantai-nongsa` | Outbound | `/layanan/outbound-team-building-batam/` | Draf |
+| **24** | Checklist Peralatan Booth Pameran B2B dan Konstruksi Rigging Khusus di Batam | `tips-pembuatan-booth-pameran-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Draf |
+| **25** | Cara Menghitung Pajak PBJT Hiburan Musik dan DJ pada Acara Ulang Tahun Perusahaan di Batam | `cara-hitung-pajak-pbjt-hiburan-event-batam` | Tips Event | `/layanan/mice-event-organizer-batam/` | Draf |
+| **26** | Panduan Memilih MC Profesional Bilingual (Inggris-Indonesia) untuk Event MICE Batam | `tips-memilih-mc-event-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Draf |
+| **27** | Konsep Gala Dinner Bertema Kemaritiman Melayu di Resort Tepi Laut Batam | `konsep-gala-dinner-maritim-melayu-batam` | Gala Dinner | `/layanan/gala-dinner-awarding-batam/` | Draf |
 | **28** | Panduan Manajemen Transportasi Bus Pariwisata untuk Rombongan Gathering 300 Pax di Batam | `manajemen-transportasi-bus-gathering-batam` | Gathering | `/layanan/corporate-gathering-batam/` | Siap Tulis |
 | **29** | Tips Dokumentasi Foto dan Video Cinematic Menggunakan Drone di Area Pantai Batam | `tips-dokumentasi-event-drone-batam` | Tips Event | `/layanan/corporate-gathering-batam/` | Siap Tulis |
 | **30** | Panduan Memilih Vendor EO All-in-One vs Menangani Sendiri Panitia Internal di Batam | `memilih-eo-all-in-one-vs-panitia-internal-batam` | Tips Event | `/` | Siap Tulis |
