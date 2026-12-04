@@ -7,7 +7,7 @@ category: "Outbound"
 tags: ["protokol k3 outbound batam", "tim medis outbound", "p3k kegiatan outbound", "outbound pantai batam", "eo batam"]
 image: "/images/blog/protokol-k3-medis-outbound-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah setiap kegiatan outbound wajib membawa tenaga medis?"
     a: "Untuk kegiatan di pantai atau area terbuka dengan peserta di atas 50 orang, kami selalu membawa minimal satu tenaga medis dan satu petugas P3K pendamping. Untuk kelompok kecil dengan aktivitas ringan, satu petugas P3K bersertifikat sering cukup, asalkan jarak ke klinik terdekat sudah diukur dan jalur evakuasi jelas."
