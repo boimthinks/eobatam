@@ -7,7 +7,7 @@ category: "Outbound"
 tags: ["rundown outbound batam", "pasang surut pantai nongsa", "outbound pantai batam", "jadwal pasang surut batam", "eo batam"]
 image: "/images/blog/rundown-outbound-pasang-surut-pantai-nongsa.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa beda waktu pasang surut di Pantai Nongsa dengan pelabuhan Batam?"
     a: "Perbedaan biasanya berkisar 20 sampai 50 menit karena posisi pantai yang lebih terbuka ke Selat Singapura. Untuk kegiatan, kami memakai tabel pasang surut pelabuhan terdekat lalu memajukan jadwal games air sekitar 45 menit sebagai pengaman. Permintaan data ke BMKG atau kantor pelabuhan setempat lebih akurat daripada aplikasi umum."
