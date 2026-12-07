@@ -7,7 +7,7 @@ category: "MICE"
 tags: ["booth pameran batam", "rigging booth pameran", "pameran b2b batam", "logistik pameran ftz", "eo batam"]
 image: "/images/blog/tips-pembuatan-booth-pameran-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa ukuran booth standar untuk pameran B2B di Batam?"
     a: "Ukuran yang paling umum adalah 3x3 meter, 3x6 meter, dan 6x6 meter. Booth 3x3 meter biasanya cukup untuk satu meja display dan dua staf. Untuk mesin atau produk besar, ukuran 6x6 meter lebih realistis karena menyisakan ruang gerak pengunjung dan tempat penyimpanan."
