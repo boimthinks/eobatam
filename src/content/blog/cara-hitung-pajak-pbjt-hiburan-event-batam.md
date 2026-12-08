@@ -7,7 +7,7 @@ category: "Tips Event"
 tags: ["pajak pbjt hiburan batam", "pajak hiburan event", "bprd batam pajak hiburan", "biaya event perusahaan", "eo batam"]
 image: "/images/blog/cara-hitung-pajak-pbjt-hiburan-event-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apa itu PBJT hiburan dan apakah berlaku untuk acara kantor?"
     a: "PBJT adalah Pajak Barang dan Jasa Tertentu yang menggantikan pajak hiburan daerah. Pajak ini dikenakan pada penyerahan jasa hiburan tertentu, seperti pertunjukan musik, karaoke, dan hiburan umum. Acara kantor bisa terkena bila menyewa jasa hiburan berbayar, misalnya penampilan band atau DJ di venue hiburan."
