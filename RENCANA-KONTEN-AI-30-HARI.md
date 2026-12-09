@@ -49,9 +49,9 @@ Dokumen ini adalah kalender editorial strategis 30 hari untuk produksi konten bl
 | **25** | Cara Menghitung Pajak PBJT Hiburan Musik dan DJ pada Acara Ulang Tahun Perusahaan di Batam | `cara-hitung-pajak-pbjt-hiburan-event-batam` | Tips Event | `/layanan/mice-event-organizer-batam/` | Draf |
 | **26** | Panduan Memilih MC Profesional Bilingual (Inggris-Indonesia) untuk Event MICE Batam | `tips-memilih-mc-event-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Draf |
 | **27** | Konsep Gala Dinner Bertema Kemaritiman Melayu di Resort Tepi Laut Batam | `konsep-gala-dinner-maritim-melayu-batam` | Gala Dinner | `/layanan/gala-dinner-awarding-batam/` | Draf |
-| **28** | Panduan Manajemen Transportasi Bus Pariwisata untuk Rombongan Gathering 300 Pax di Batam | `manajemen-transportasi-bus-gathering-batam` | Gathering | `/layanan/corporate-gathering-batam/` | Siap Tulis |
-| **29** | Tips Dokumentasi Foto dan Video Cinematic Menggunakan Drone di Area Pantai Batam | `tips-dokumentasi-event-drone-batam` | Tips Event | `/layanan/corporate-gathering-batam/` | Siap Tulis |
-| **30** | Panduan Memilih Vendor EO All-in-One vs Menangani Sendiri Panitia Internal di Batam | `memilih-eo-all-in-one-vs-panitia-internal-batam` | Tips Event | `/` | Siap Tulis |
+| **28** | Panduan Manajemen Transportasi Bus Pariwisata untuk Rombongan Gathering 300 Pax di Batam | `manajemen-transportasi-bus-gathering-batam` | Gathering | `/layanan/corporate-gathering-batam/` | Draf |
+| **29** | Tips Dokumentasi Foto dan Video Cinematic Menggunakan Drone di Area Pantai Batam | `tips-dokumentasi-event-drone-batam` | Tips Event | `/layanan/corporate-gathering-batam/` | Draf |
+| **30** | Panduan Memilih Vendor EO All-in-One vs Menangani Sendiri Panitia Internal di Batam | `memilih-eo-all-in-one-vs-panitia-internal-batam` | Tips Event | `/` | Draf |
 
 ---
 

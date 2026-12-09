@@ -1,13 +1,13 @@
 ---
 title: "Konsep Gala Dinner Bertema Kemaritiman Melayu Batam"
 description: "Panduan konsep gala dinner bertema kemaritiman Melayu di resort tepi laut Batam, dari tata panggung, pencahayaan, menu daerah, sampai pilihan talent."
-publishDate: "2026-12-10"
+publishDate: "2026-12-09"
 author: "Muhammad Zazuli"
 category: "Gala Dinner"
 tags: ["gala dinner tema melayu batam", "tema kemaritiman melayu", "gala dinner resort batam", "awarding night batam", "eo batam"]
 image: "/images/blog/konsep-gala-dinner-maritim-melayu-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Kenapa tema kemaritiman Melayu cocok untuk gala dinner di Batam?"
     a: "Tema ini dekat dengan identitas daerah Kepulauan Riau dan mudah diwujudkan di resort tepi laut Nongsa atau Barelang tanpa dekorasi berlebihan. Tamu dari luar Batam dan Singapura mendapat pengalaman lokal yang terasa alami, bukan tema generik yang sama di setiap kota."

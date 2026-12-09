@@ -7,7 +7,7 @@ category: "MICE"
 tags: ["mc bilingual batam", "mc event mice batam", "mc seminar internasional", "protokol acara batam", "eo batam"]
 image: "/images/blog/tips-memilih-mc-event-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah MC yang fasih bahasa Inggris pasti cocok untuk event MICE?"
     a: "Belum tentu. Event MICE menuntut penguasaan protokol, urutan acara, dan istilah teknis. MC yang lancar percakapan belum tentu siap menyebut nama pejabat, jabatan, dan sebutan protokoler dengan tepat. Uji dengan skrip acara nyata sebelum memutuskan."
