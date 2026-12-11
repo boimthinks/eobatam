@@ -7,7 +7,7 @@ category: "Gathering"
 tags: ["sewa bus gathering batam", "transportasi rombongan batam", "bus pariwisata batam", "gathering 300 pax", "eo batam"]
 image: "/images/blog/manajemen-transportasi-bus-gathering-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa bus yang dibutuhkan untuk gathering 300 peserta di Batam?"
     a: "Dengan bus pariwisata 45 kursi, 300 peserta memerlukan tujuh unit karena enam bus hanya menyediakan 270 kursi. Tambahkan satu unit cadangan, sehingga total delapan bus. Kursi cadangan juga dipakai panitia, tim medis, dan kru yang ikut berpindah lokasi."
