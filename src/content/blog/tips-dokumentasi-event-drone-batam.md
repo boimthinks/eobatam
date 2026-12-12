@@ -7,7 +7,7 @@ category: "Tips Event"
 tags: ["dokumentasi drone batam", "drone event pantai", "video event batam", "aturan terbang drone", "eo batam"]
 image: "/images/blog/tips-dokumentasi-event-drone-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah drone boleh diterbangkan di pantai Nongsa tanpa izin?"
     a: "Di ruang udara tidak terkendali, penerbangan sampai 400 kaki atau 120 meter di atas permukaan tanah tidak memerlukan persetujuan Direktur Jenderal Perhubungan Udara. Namun kawasan Keselamatan Operasi Penerbangan bandara dan radius tiga nautical mile dari helipad tetap wajib persetujuan, jadi lokasi perlu dicek lebih dulu."

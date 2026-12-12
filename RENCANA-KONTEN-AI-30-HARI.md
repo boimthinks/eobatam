@@ -66,11 +66,11 @@ tidak bertumpang tindih dengan 15 artikel terbit.
 |:---:|:---|:---|:---|:---|:---:|
 | **31** | Sewa Alat Terpisah vs Paket Event All-in-One di Batam | `sewa-alat-event-terpisah-vs-paket-all-in-one-batam` | Tips Event | `/layanan/` | Siap Tulis |
 | **32** | Titik Rigging dan Beban Panggung Indoor Hotel Batam | `panduan-titik-rigging-beban-panggung-indoor-batam` | Tips Event | `/layanan/gala-dinner-awarding-batam/` | Siap Tulis |
-| **33** | Rundown Peresmian Kantor Cabang dan Product Launching | `rundown-peresmian-kantor-product-launching-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
-| **34** | Genset dan Panel Daya Panggung Hiburan Resort Nongsa | `distribusi-daya-genset-panggung-resort-nongsa` | Tips Event | `/layanan/gala-dinner-awarding-batam/` | Siap Tulis |
+| **33** | Rundown Peresmian Kantor Cabang dan Product Launching | `rundown-peresmian-kantor-product-launching-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Draf 2026-12-18 |
+| **34** | Genset dan Panel Daya Panggung Hiburan Resort Nongsa | `distribusi-daya-genset-panggung-resort-nongsa` | Tips Event | `/layanan/gala-dinner-awarding-batam/` | Draf 2026-12-19 |
 | **35** | Sertifikat dan Akreditasi Peserta Seminar di Batam | `sertifikasi-akreditasi-peserta-seminar-batam` | MICE | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
 | **36** | Transportasi Tamu VIP dan Parkir Rombongan Batam Center | `transportasi-tamu-vip-parkir-event-batam-center` | Tips Event | `/layanan/mice-event-organizer-batam/` | Siap Tulis |
-| **37** | Rekomendasi Hotel Transit dan Penginapan Kru Event Batam | `hotel-transit-penginapan-vendor-event-batam` | Venue | `/layanan/corporate-gathering-batam/` | Siap Tulis |
+| **37** | Rekomendasi Hotel Transit dan Penginapan Kru Event Batam | `hotel-transit-penginapan-vendor-event-batam` | Venue | `/layanan/corporate-gathering-batam/` | Draf 2026-12-17 |
 
 Catatan cakupan silo untuk gelombang kedua:
 
@@ -93,3 +93,14 @@ Setiap eksekusi harian wajib mengikuti urutan:
 4. Pastikan frontmatter memiliki array `faq` (5-6 butir) dan minimal 2 internal link.
 5. Daftarkan URL artikel baru ke `src/utils/internalLinks.ts`, `SUMBER-PENGETAHUAN.md`, dan perbarui status di file ini.
 6. Jalankan `npm run build` dan verifikasi exit code 0.
+
+---
+
+## 2c. Tambahan Produksi Desember 2026
+
+Tiga topik baru di luar kalender awal, tidak bertumpang tindih dengan artikel yang sudah ada:
+
+| Tanggal | Slug | Kategori | Target Internal Link |
+| --- | --- | --- | --- |
+| 2026-12-20 | `jalur-evakuasi-kesiapan-darurat-acara-korporasi-batam` | Tips Event | `/layanan/mice-event-organizer-batam/` |
+| 2026-12-21 | `jadwal-load-in-load-out-produksi-event-hotel-batam` | Tips Event | `/layanan/corporate-gathering-batam/` |

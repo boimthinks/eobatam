@@ -167,4 +167,28 @@ export const INTERNAL_LINKS: InternalLinkItem[] = [
     category: 'blog',
     keywords: ['genset silent batam', 'daya listrik panggung', 'kapasitas genset event', 'panel distribusi panggung', 'kelistrikan event batam'],
   },
+  {
+    title: 'Rundown Peresmian Kantor Cabang dan Product Launching Batam',
+    url: '/blog/rundown-peresmian-kantor-product-launching-batam/',
+    category: 'blog',
+    keywords: ['rundown peresmian kantor batam', 'product launching batam', 'grand opening kantor', 'rundown acara resmi batam'],
+  },
+  {
+    title: 'Distribusi Daya Genset dan Panel Panggung Resort Nongsa',
+    url: '/blog/distribusi-daya-genset-panggung-resort-nongsa/',
+    category: 'blog',
+    keywords: ['distribusi daya panggung', 'panel listrik event', 'genset resort nongsa', 'pembagian beban genset'],
+  },
+  {
+    title: 'Jalur Evakuasi dan Kesiapan Darurat Acara Korporasi Batam',
+    url: '/blog/jalur-evakuasi-kesiapan-darurat-acara-korporasi-batam/',
+    category: 'blog',
+    keywords: ['jalur evakuasi event', 'keselamatan acara batam', 'safety briefing kru event', 'tim p3k acara'],
+  },
+  {
+    title: 'Jadwal Load-in dan Load-out Produksi Event di Hotel Batam',
+    url: '/blog/jadwal-load-in-load-out-produksi-event-hotel-batam/',
+    category: 'blog',
+    keywords: ['load in event batam', 'jadwal bongkar muat event', 'lift barang hotel', 'produksi event ballroom'],
+  },
 ];
