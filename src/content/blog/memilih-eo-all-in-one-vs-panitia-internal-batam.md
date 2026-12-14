@@ -1,13 +1,13 @@
 ---
 title: "EO All-in-One vs Panitia Internal untuk Event Batam"
 description: "Perbandingan menangani event kantor dengan EO all-in-one atau panitia internal di Batam, dari waktu kerja, risiko, sampai pos biaya tersembunyi."
-publishDate: "2026-12-13"
+publishDate: "2026-12-14"
 author: "Muhammad Zazuli"
 category: "Tips Event"
 tags: ["eo all-in-one batam", "panitia internal event", "jasa event organizer batam", "vendor event batam", "eo batam"]
 image: "/images/blog/memilih-eo-all-in-one-vs-panitia-internal-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Kapan panitia internal masih cukup untuk menangani acara kantor?"
     a: "Untuk rapat internal di kantor sendiri, peserta di bawah 50 orang, tanpa panggung hiburan, dan tanpa izin keramaian, panitia internal biasanya masih memadai. Yang perlu diperhatikan adalah acara yang melibatkan peserta luar, area publik, atau produksi panggung, karena tanggung jawabnya berpindah dari urusan rapat menjadi urusan penyelenggaraan."
