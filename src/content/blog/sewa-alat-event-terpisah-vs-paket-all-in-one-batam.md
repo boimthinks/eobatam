@@ -1,13 +1,13 @@
 ---
 title: "Sewa Alat Terpisah vs Paket Event All-in-One di Batam"
 description: "Perbandingan sewa alat event terpisah dan paket all-in-one di Batam, dari biaya operator, transportasi, rigging, sampai risiko teknis saat hari H."
-publishDate: "2026-12-14"
+publishDate: "2026-12-16"
 author: "Muhammad Zazuli"
 category: "Tips Event"
 tags: ["sewa alat event batam", "paket event all-in-one", "vendor sound batam", "rigging panggung batam", "eo batam"]
 image: "/images/blog/sewa-alat-event-terpisah-vs-paket-all-in-one-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah EO Batam Production menerima sewa sound system atau panggung secara terpisah?"
     a: "Tidak. Peralatan audio, panggung, pencahayaan, dan multimedia disajikan sebagai bagian dari paket event terintegrasi. Kebijakan ini berlaku karena alat tanpa perencanaan acara, operator tetap, dan penanggung jawab teknis sering menjadi sumber masalah di lapangan."
