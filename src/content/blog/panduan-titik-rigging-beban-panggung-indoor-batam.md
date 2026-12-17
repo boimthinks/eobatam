@@ -1,13 +1,13 @@
 ---
 title: "Panduan Titik Rigging dan Beban Panggung Indoor Hotel Batam"
 description: "Panduan titik rigging dan batas beban panggung indoor di ballroom hotel Batam, dari persetujuan engineering, hoist, sampai jalur load-in."
-publishDate: "2026-12-15"
+publishDate: "2026-12-17"
 author: "Muhammad Zazuli"
 category: "Tips Event"
 tags: ["titik rigging ballroom batam", "beban panggung indoor", "rigging hotel batam", "gala dinner batam", "eo batam"]
 image: "/images/blog/panduan-titik-rigging-beban-panggung-indoor-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah semua ballroom hotel di Batam punya titik rigging?"
     a: "Tidak. Sebagian ballroom dibangun tanpa titik gantung permanen, terutama ruangan yang plafonnya memakai sistem akustik gantung. Untuk ruangan seperti itu, panggung dibangun dengan ground support, bukan digantung dari plafon."
