@@ -41,14 +41,7 @@ const articleSchema = {
     "image": "https://eobatam.web.id/images/author/zazuli.webp",
     "jobTitle": "Praktisi Event Organizer"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "EO Batam Production",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://eobatam.web.id/favicon.svg"
-    }
-  },
+  "publisher": { "@id": "https://eobatam.web.id/#organization" },
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": articleUrl
@@ -80,21 +73,6 @@ const breadcrumbSchema = {
   ]
 };
 const schemas: any[] = [articleSchema, breadcrumbSchema];
-
-if (post.data.faq && post.data.faq.length > 0) {
-  schemas.push({
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": post.data.faq.map((item: { q: string; a: string }) => ({
-      "@type": "Question",
-      "name": item.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": item.a
-      }
-    }))
-  });
-}
 ---
 
 <BaseLayout

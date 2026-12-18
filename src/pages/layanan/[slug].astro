@@ -26,19 +26,7 @@ const serviceSchema = {
   "name": service.title,
   "serviceType": service.shortTitle,
   "description": service.description,
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "EO Batam Production",
-    "telephone": "+6281373703639",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Ruko Mega Legenda 2 Blok B2 No.7, Baloi Permai",
-      "addressLocality": "Kota Batam",
-      "addressRegion": "Kepulauan Riau",
-      "postalCode": "29431",
-      "addressCountry": "ID"
-    }
-  },
+  "provider": { "@id": "https://eobatam.web.id/#localbusiness" },
   "areaServed": {
     "@type": "City",
     "name": "Kota Batam"
@@ -48,19 +36,6 @@ const serviceSchema = {
     "priceCurrency": "IDR",
     "description": service.priceRange
   }
-};
-
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": service.faq.map((item) => ({
-    "@type": "Question",
-    "name": item.q,
-    "acceptedAnswer": {
-      "@type": "Answer",
-      "text": item.a
-    }
-  }))
 };
 
 const breadcrumbSchema = {
@@ -93,7 +68,7 @@ const breadcrumbSchema = {
   title={`${service.title} | Jasa Event Organizer Batam - EO Batam Production`}
   description={`${service.description} EO Batam Production adalah jasa event organizer Batam all-in-one terpercaya.`}
   image={service.image}
-  schema={[serviceSchema, faqSchema, breadcrumbSchema]}
+  schema={[serviceSchema, breadcrumbSchema]}
 >
   <Breadcrumbs
     items={[
@@ -340,9 +315,9 @@ const breadcrumbSchema = {
                   <span class="font-mono text-[10px] uppercase font-bold text-slate-400 block">
                     {spec.category}
                   </span>
-                  <h5 class="text-sm font-bold text-[#002366]">
+                  <h4 class="text-sm font-bold text-[#002366]">
                     {spec.equipment}
-                  </h5>
+                  </h4>
                   <p class="text-xs text-slate-600 leading-relaxed">
                     {spec.specification}
                   </p>
@@ -364,9 +339,9 @@ const breadcrumbSchema = {
               {service.venueAnalysis.map((venue) => (
                 <div class="p-4 bg-white border border-slate-200 rounded-lg hover:border-[#002366] transition-all space-y-2">
                   <div class="flex flex-wrap items-center justify-between gap-2">
-                    <h5 class="text-sm font-bold text-[#002366]">
+                    <h4 class="text-sm font-bold text-[#002366]">
                       {venue.name} ({venue.area})
-                    </h5>
+                    </h4>
                     <span class="px-2 py-0.5 rounded bg-blue-50 text-[#002366] text-xs font-mono font-bold border border-blue-200">
                       Kapasitas: {venue.capacity}
                     </span>
@@ -473,9 +448,9 @@ const breadcrumbSchema = {
                     href={spoke.href}
                     class="p-4 bg-white border border-slate-200 rounded-lg hover:border-[#002366] hover:shadow-sm transition-all block group"
                   >
-                    <h5 class="text-sm font-bold text-[#002366] group-hover:text-[#0c3d9c] group-hover:underline mb-1">
+                    <h4 class="text-sm font-bold text-[#002366] group-hover:text-[#0c3d9c] group-hover:underline mb-1">
                       {spoke.title}
-                    </h5>
+                    </h4>
                     <p class="text-xs text-slate-500 line-clamp-2">
                       {spoke.excerpt}
                     </p>
