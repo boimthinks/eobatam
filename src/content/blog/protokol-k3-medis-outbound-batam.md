@@ -39,6 +39,14 @@ Kerahasiaan data perlu dijaga. Cukup tandai kode peserta dan kondisi yang releva
 
 Untuk 200 peserta, susunan minimal yang kami bawa adalah satu tenaga medis, dua petugas P3K, satu koordinator lapangan, dan satu petugas logistik yang mengurus air minum serta tenda. Rasio fasilitator tetap 1 banding 15 untuk permainan, terpisah dari tim medis.
 
+| Peran | Jumlah minimal untuk 200 peserta | Tugas |
+|---|---|---|
+| Tenaga medis | 1 | Berdiri di pos tetap yang melihat seluruh area |
+| Petugas P3K | 2 | Satu di pos, satu berkeliling dengan tas punggung |
+| Koordinator lapangan | 1 | Mengoordinasi jalannya acara |
+| Petugas logistik | 1 | Mengurus air minum dan tenda |
+| Fasilitator | Rasio 1 banding 15 | Memandu games, terpisah dari tim medis |
+
 Tim medis tidak ikut memandu games. Mereka berdiri di pos tetap yang bisa melihat seluruh area dan menyimpan kotak P3K, tabung oksigen portabel, serta tandu lipat. Satu petugas P3K berkeliling dengan tas punggung kecil berisi kasa, plester, dan oralit untuk menangani luka ringan tanpa harus kembali ke pos.
 
 Nomor darurat ditempel di papan informasi dan dibagikan ke ketua kelompok. Nomor yang dicantumkan meliputi tim medis, koordinator acara, dan fasilitas kesehatan terdekat. Jangan mengandalkan satu nomor saja karena jaringan seluler di beberapa titik pantai Batam tidak stabil.

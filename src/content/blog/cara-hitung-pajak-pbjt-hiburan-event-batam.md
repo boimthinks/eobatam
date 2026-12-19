@@ -31,7 +31,16 @@ Artikel ini membahas cara menghitung PBJT hiburan pada event perusahaan di Batam
 
 PBJT dikenakan pada penyerahan jasa hiburan tertentu. Contoh yang paling relevan untuk acara perusahaan adalah pertunjukan musik, DJ, karaoke, dan hiburan umum lainnya. Yang menjadi objek adalah jasa hiburannya, bukan seluruh rangkaian acara.
 
-Biaya katering, dekorasi, sewa ruang, dan dokumentasi bukan objek PBJT hiburan. Biaya itu punya perlakuan pajak sendiri, biasanya PPN bila penyedia jasa adalah pengusaha kena pajak. Karena itu, tagihan dari vendor sebaiknya dirinci per komponen sejak awal.
+Biaya katering, dekorasi, sewa ruang, dan dokumentasi bukan objek PBJT hiburan. Biaya itu punya perlakuan pajak sendiri, biasanya PPN bila penyedia jasa adalah pengusaha kena pajak.
+
+| Komponen tagihan | Objek PBJT hiburan | Catatan |
+|---|---|---|
+| Jasa band, DJ, karaoke | Ya | Dikenakan atas nilai penyerahan jasa hiburan |
+| Katering | Tidak | Mengikuti ketentuan pajak tersendiri, biasanya PPN bila vendor berstatus pengusaha kena pajak |
+| Dekorasi dan sewa ruang | Tidak | Punya perlakuan pajak sendiri, bukan objek PBJT |
+| Dokumentasi | Tidak | Bukan jasa hiburan, sehingga tidak dipungut PBJT |
+
+Karena itu, tagihan dari vendor sebaiknya dirinci per komponen sejak awal.
 
 Bila satu vendor menyediakan paket lengkap termasuk band, katering, dan dekorasi, minta rincian nilai per komponen. Tanpa rincian, dasar pengenaan pajak bisa dihitung dari total tagihan dan angkanya menjadi lebih besar dari seharusnya.
 

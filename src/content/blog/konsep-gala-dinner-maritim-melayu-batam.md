@@ -43,6 +43,13 @@ Di halaman resort Nongsa, alam sudah menyediakan latar laut dan angin malam. Yan
 
 Jarak antara area makan dan panggung di luar ruangan jangan terlalu jauh. Angin laut membawa suara pergi, sehingga penataan speaker perlu diarahkan ke area meja tanpa memekakkan tamu di baris depan.
 
+| Aspek | Ballroom hotel | Halaman resort tepi laut |
+|---|---|---|
+| Tantangan utama | Menjaga suasana hangat di ruang besar ber-AC | Angin malam dan cuaca yang bisa berubah |
+| Pencahayaan | Lampu ambient hangat di dinding dan sorot lembut ke meja tamu | Fokus ke panggung dan jalur, meja memakai lampu kecil |
+| Tata suara | Volume bisa diatur merata di ruang tertutup | Angin membawa suara, speaker diarahkan ke area meja |
+| Rencana cadangan | Tidak bergantung cuaca | Ballroom cadangan di resort yang sama atau tenda transparan bersisi penutup |
+
 ## Susunan acara yang menjaga tempo
 
 Pembukaan dimulai dengan tari persembahan Melayu singkat berdurasi lima sampai tujuh menit. Tarian ini berfungsi sebagai penyambutan resmi, bukan pertunjukan panjang. Setelah itu masuk sambutan manajemen, makan malam, dan penyerahan penghargaan.

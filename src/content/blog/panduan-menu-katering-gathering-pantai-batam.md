@@ -37,6 +37,13 @@ Vendor yang biasa melayani hotel belum tentu siap dengan kondisi ini. Peralatan 
 
 Perbedaan ketiga adalah air. Tamu di pantai minum jauh lebih banyak. Sediakan minimal dua gelas air per orang, plus air kelapa atau infused water di pos tertentu. Minuman dingin yang habis di tengah acara lebih sering dikeluhkan daripada kekurangan lauk.
 
+| Aspek | Prasmanan hotel | Konsumsi di pantai |
+|---|---|---|
+| Alur tamu | Tamu duduk dan staf yang melayani | Tamu berdiri, berjalan dari pos games, lalu menyerbu buffet dalam 15 menit pertama |
+| Peralatan | Chafing dish dan piring keramik berat | Peralatan ringan, stabil, dan mudah dibersihkan dari pasir |
+| Kebutuhan air | Normal | Jauh lebih banyak, minimal dua gelas per orang |
+| Risiko utama | Antrean lambat | Es cepat mencair, angin membawa piring kertas, dan pasir masuk ke meja |
+
 ## Komposisi menu untuk 200 sampai 500 pax
 
 Menu yang aman untuk rombongan besar terdiri dari karbohidrat, protein, sayur, buah, dan satu hidangan penutup. Jumlah item sebaiknya tidak lebih dari delapan. Semakin banyak pilihan, semakin lambat antrean dan semakin besar sisa makanan.

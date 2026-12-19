@@ -72,6 +72,13 @@ Acara kantor kecil dengan peserta di bawah 50 orang, tanpa panggung, dan tanpa h
 
 Sewa terpisah juga masuk akal bila perusahaan sudah punya tim teknis internal yang biasa menangani acara. Dalam kondisi itu, vendor luar hanya memasok alat, sementara tanggung jawab operasional tetap di tangan tim sendiri.
 
+| Aspek | Sewa alat terpisah | Paket all-in-one |
+|---|---|---|
+| Tanggung jawab teknis | Terpisah antara pemilik alat dan operator | Satu penanggung jawab teknis |
+| Titik koordinasi | Beberapa kontrak dan vendor | Satu pintu produksi |
+| Cocok untuk | Rapat internal di meeting room, acara di bawah 50 orang, perusahaan dengan tim teknis internal | Gathering korporasi, gala dinner, acara dengan panggung dan hiburan |
+| Pos biaya | Harga alat terlihat sederhana, tetapi operator, rigging, dan genset sering terpisah | Satu paket mencakup konsumsi, venue, games, MC, panggung, dan dokumentasi |
+
 ## Kebijakan paket terintegrasi dan alasan di baliknya
 
 EO Batam Production tidak melayani persewaan alat secara eceran. Sound, panggung, pencahayaan, dan multimedia hanya tersedia sebagai bagian dari paket event. Aturan ini bukan untuk memaksa klien membeli lebih banyak, tetapi karena alat yang bergerak tanpa perencanaan acara cenderung berakhir dengan dua masalah: spesifikasi tidak cocok dan tidak ada yang bertanggung jawab saat bermasalah.

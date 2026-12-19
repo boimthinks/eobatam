@@ -31,6 +31,12 @@ Artikel ini menyusun checklist booth pameran dari sisi produksi, bukan dari sisi
 
 Ukuran booth ditentukan oleh apa yang dipamerkan, bukan oleh sisa anggaran. Booth 3x3 meter cocok untuk konsultasi jasa, produk kecil, dan display digital. Booth 3x6 meter memberi ruang untuk dua area: display produk dan meja diskusi. Booth 6x6 meter atau lebih dipakai untuk mesin, kendaraan, atau produk yang butuh jarak pandang.
 
+| Ukuran booth | Pembagian ruang | Cocok untuk |
+|---|---|---|
+| 3x3 meter | Satu area display dan konsultasi | Konsultasi jasa, produk kecil, display digital |
+| 3x6 meter | Dua area: display produk dan meja diskusi | Produk yang butuh ruang diskusi |
+| 6x6 meter atau lebih | Area luas dengan jarak pandang | Mesin, kendaraan, produk besar |
+
 Jangan lupa menghitung ruang penyimpanan. Karton, tas, dan perlengkapan staf sering diletakkan di belakang meja dan mengganggu tampilan. Sediakan gudang kecil di belakang booth atau manfaatkan ruang penyimpanan venue.
 
 Untuk pameran di Batam Center, lebar lorong dan pintu masuk venue perlu diukur sebelum desain dikunci. Booth yang dirancang lebar bisa gagal masuk lift atau pintu servis.

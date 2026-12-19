@@ -49,6 +49,13 @@ Games air seperti estafet kayak, permainan di air dangkal, atau snorkeling ringa
 
 Jendela aman biasanya 2 sampai 3 jam di sekitar puncak surut. Di luar jendela itu, games air diganti dengan games basah terkontrol seperti ember estafet atau seluncur air kecil di area yang sudah dibatasi. Peserta yang tidak bisa berenang tetap di pos kering.
 
+| Jendela waktu | Kondisi lapangan | Aktivitas yang cocok |
+|---|---|---|
+| Sekitar puncak surut, 2 sampai 3 jam | Hamparan pasir lebar, air rendah | Games lapang dan games air ringan |
+| Air mulai naik | Area pasir menyempit | Pindah ke rumput, halaman parkir kosong, atau pendopo |
+| Pukul 11.00 sampai 15.00 | Panas paling terik | Makan siang, istirahat di naungan, atau games minim gerakan |
+| Sore menjelang hujan | Angin dan gelombang bisa berubah | Perpendek games atau pindah ke sesi indoor |
+
 Pengaman tambahan adalah penanda batas. Pasang pelampung atau tali berwarna cerah dengan jarak 10 meter dari garis air. Batas ini diberitahukan ke semua fasilitator dan peserta sebelum games dimulai.
 
 ## Area cadangan saat air pasang

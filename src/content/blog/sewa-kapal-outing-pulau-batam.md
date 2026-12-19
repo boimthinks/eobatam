@@ -33,6 +33,13 @@ Ada dua jenis kapal yang biasa dipakai untuk outing di Batam. Pompong adalah kap
 
 Pompong cocok untuk rombongan yang membawa banyak barang, seperti sound portable, cooler box, dan peralatan games. Deknya lebih stabil untuk peserta yang tidak biasa naik kapal. Kekurangannya, waktu tempuh lebih lama dan suara mesin lebih keras.
 
+| Aspek | Pompong | Speedboat |
+|---|---|---|
+| Bahan dan dek | Kayu dengan dek lebar | Rangka cepat dengan ruang sempit |
+| Kapasitas | 12 sampai 20 penumpang | 8 sampai 12 orang |
+| Kelebihan | Stabil untuk barang banyak dan peserta yang tidak biasa naik kapal | Waktu tempuh lebih cepat |
+| Kekurangan | Perjalanan lebih lama, suara mesin lebih keras | Ruang terbatas untuk peralatan |
+
 Speedboat cocok untuk peserta terbatas, misalnya panitia yang berangkat lebih awal untuk menyiapkan lokasi. Untuk rombongan besar, kombinasi keduanya sering lebih efisien: panitia dan peralatan berangkat dengan pompong, tamu VIP dengan speedboat.
 
 ## Titik keberangkatan yang menentukan durasi

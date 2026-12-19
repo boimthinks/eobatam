@@ -8,6 +8,17 @@ tags: ["outbound batam", "team building batam", "pantai nongsa", "pantai barelan
 image: "/images/blog/rekomendasi-outbound-batam.webp"
 schemaType: "Article"
 draft: false
+faq:
+  - q: "Lebih cocok Nongsa atau Barelang untuk outbound kantor di Batam?"
+    a: "Nongsa cocok untuk corporate gathering premium karena resor bintang empat sampai lima, pantai privat, padang rumput terawat, dan hanya 15 menit dari Bandara Hang Nadim. Barelang lebih cocok untuk gathering divisi skala besar dan family day santai, dengan akses 35 sampai 60 menit dari Batam Center lewat Trans Barelang."
+  - q: "Lokasi mana yang mampu menampung 300 peserta dalam satu sesi outbound?"
+    a: "Batam View Beach Resort di Nongsa memiliki lapangan team building field yang datar dan luas, mampu menampung rombongan hingga 300 peserta dalam satu sesi permainan. Lokasi ini juga punya pantai berpasir landai dengan pohon kelapa yang teduh."
+  - q: "Pantai pasir putih di kawasan Barelang mana yang cocok untuk family gathering?"
+    a: "Pantai Glory Melur, terletak setelah Jembatan 4 Barelang di Pulau Galang, dikenal dengan pasir putih bersih dan perairan tenang. Tersedia gazebo kayu yang rapi dengan tarif masuk ekonomis, cocok untuk piknik santai rombongan karyawan pabrik."
+  - q: "Apa yang perlu dicek sebelum memilih venue outbound pantai di Batam?"
+    a: "Periksa jadwal pasang surut air laut karena permainan pantai membutuhkan area pasir kering, siapkan rencana cadangan untuk hujan mendadak seperti aula indoor atau tenda, dan pastikan fasilitator atau master game yang membawakan acara memang berpengalaman."
+  - q: "Apakah EO Batam Production menyediakan survey lokasi gratis?"
+    a: "Ya. EO Batam Production melayani survey lokasi gratis dan bisa datang ke kantor Anda di Batam untuk mempresentasikan konsep kegiatan, mulai dari penentuan venue, master game, perlengkapan permainan, hingga katering prasmanan. Hubungi WhatsApp 0813-7370-3639."
 ---
 Aktivitas luar ruangan seperti team building dan fun games outbound merupakan instrumen efektif untuk mempererat soliditas tim karyawan perusahaan. Kota Batam dianugerahi garis pantai tropis yang panjang dan beragam karakter kontur. Rekomendasi berikut disusun oleh tim jasa event organizer Batam berdasarkan pengalaman lapangan menangani rombongan korporat.
 

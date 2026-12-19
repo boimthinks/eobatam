@@ -47,6 +47,13 @@ Kriteria ketiga adalah pengalaman dengan protokol. Tanyakan apakah MC pernah men
 
 Pada konferensi dengan sesi panel, MC dan moderator sebaiknya diisi dua orang berbeda. MC mengatur alur acara, sedangkan moderator memandu diskusi dan mengelola pertanyaan. Menyatukan keduanya membuat MC kelelahan dan kehilangan fokus pada bagian acara berikutnya.
 
+| Aspek | MC | Moderator |
+|---|---|---|
+| Peran utama | Mengatur alur acara dan transisi antar sesi | Memandu diskusi panel dan mengelola pertanyaan |
+| Saat sesi melebihi waktu | Menyiapkan segmen berikutnya | Menutup sesi diskusi |
+| Keahlian penting | Bilingual, memahami protokol nama dan jabatan | Menguasai topik pembicaraan |
+| Posisi pada panel | Mengatur urutan dan pengumuman | Mengarahkan pertanyaan dan diskusi |
+
 Pembagian peran ini juga membantu saat sesi berjalan melebihi waktu. Moderator bisa menutup sesi, sementara MC menyiapkan segmen berikutnya. Tanpa pembagian, transisi antar sesi menjadi panjang dan peserta mulai bosan.
 
 Untuk acara dengan pembicara internasional, moderator yang menguasai topik lebih penting daripada bilingual. MC cukup memastikan transisi dan pengumuman berjalan lancar.

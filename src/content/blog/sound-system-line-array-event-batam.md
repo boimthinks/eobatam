@@ -35,6 +35,13 @@ Point source memakai satu atau dua speaker utama dengan horn untuk mengarahkan s
 
 Perbedaan lain ada pada penempatan. Line array butuh ketinggian dan titik gantung. Point source bisa diletakkan di atas panggung atau di samping, cukup dengan standar speaker yang kokoh. Untuk acara yang dipersiapkan dalam hitungan jam, perbedaan ini sangat terasa.
 
+| Aspek | Line array | Point source |
+|---|---|---|
+| Pola sebaran | Menyempit vertikal dan melebar horizontal | Menyebar dari satu titik dengan horn |
+| Jarak efektif | Tetap kuat sampai sekitar 40 meter | Berkurang seiring jarak |
+| Penempatan | Butuh ketinggian dan titik gantung | Cukup standar speaker di panggung atau samping |
+| Cocok untuk | Panggung pantai dan lapangan terbuka | Ballroom berplafon terbatas, ruang rapat, panggung kecil |
+
 ## Line array untuk panggung pantai dan lapangan
 
 Panggung pantai di Nongsa atau Barelang punya tantangan khas: tidak ada dinding, angin membawa suara jauh, dan penonton berdiri menyebar. Line array dengan empat sampai enam elemen per sisi biasanya mampu menjangkau area 30 sampai 40 meter dengan jelas.

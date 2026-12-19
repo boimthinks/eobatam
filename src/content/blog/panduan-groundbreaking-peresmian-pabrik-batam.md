@@ -49,6 +49,13 @@ Rangkaian upacara umumnya terdiri dari registrasi, pembukaan, sambutan, doa, pel
 
 Susun sambutan maksimal tiga orang, masing-masing 5 sampai 7 menit. Pidato direksi yang panjang di bawah tenda panas akan membuat tamu kehilangan fokus. Bila ada sambutan dari pemerintah daerah, tempatkan setelah sambutan perusahaan agar tamu utama tidak menunggu terlalu lama.
 
+| Komponen upacara | Patokan yang dipakai | Alasan |
+|---|---|---|
+| Total durasi | 90 sampai 120 menit | Lebih dari itu tamu mulai mencari tempat berteduh |
+| Sambutan | Maksimal 3 orang, masing-masing 5 sampai 7 menit | Pidato panjang di bawah tenda panas menurunkan fokus tamu |
+| Sesi foto | Langsung setelah penandatanganan prasasti | Tamu masih rapi dan panggung belum dipenuhi kru |
+| Daftar urutan foto | Ditempel di belakang panggung | Protokol bisa mengarahkan tanpa kebingungan |
+
 Sesi foto sebaiknya langsung setelah penandatanganan, bukan setelah makan. Tamu masih rapi dan panggung belum dipenuhi kru. Sediakan daftar urutan foto yang ditempel di belakang panggung agar protokol bisa mengarahkan tanpa kebingungan.
 
 ## Perlengkapan seremonial yang sering terlambat datang

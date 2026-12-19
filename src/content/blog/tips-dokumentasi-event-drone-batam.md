@@ -31,6 +31,13 @@ PM 37 Tahun 2020 mengatur pengoperasian pesawat udara tanpa awak di ruang udara 
 
 Aturan yang lebih sering terlewat adalah kawasan terlarang. Penerbangan di ruang udara terkendali, di dalam Kawasan Keselamatan Operasi Penerbangan bandara, atau dalam radius tiga nautical mile dari helipad di luar KKOP tetap memerlukan persetujuan. Beberapa kawasan juga punya larangan dari instansi pengelolanya, bukan hanya dari otoritas penerbangan.
 
+| Lokasi atau ketinggian | Persetujuan Dirjen Perhubungan Udara | Catatan |
+|---|---|---|
+| Ruang udara tidak terkendali sampai 400 kaki (sekitar 120 meter) | Tidak diperlukan | Batas atas operasi tanpa persetujuan |
+| Di atas 400 kaki di ruang udara tidak terkendali | Wajib | Diajukan lewat sistem daring Ditjen Perhubungan Udara |
+| Kawasan Keselamatan Operasi Penerbangan bandara | Wajib | Termasuk kawasan dekat Bandara Hang Nadim |
+| Radius tiga nautical mile dari helipad | Wajib | Berlaku meski di luar KKOP bandara |
+
 Pengajuan izin dilakukan melalui sistem daring Ditjen Perhubungan Udara. Prosesnya butuh waktu, jadi jangan mengajukan pada pagi hari acara. Untuk event yang lokasinya dekat bandara, kami meminta konfirmasi tertulis dari pengelola venue dan mencatat nomor izin di dokumen produksi.
 
 ## Membaca lokasi pantai Batam dari sisi ruang udara
