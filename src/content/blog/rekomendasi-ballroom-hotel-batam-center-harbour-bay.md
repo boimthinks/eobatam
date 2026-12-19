@@ -1,5 +1,5 @@
 ---
-title: "Rekomendasi Ballroom Hotel di Batam Center dan Harbour Bay untuk Rapat Kerja Nasional"
+title: "Ballroom Hotel Batam Center vs Harbour Bay untuk Rapat Kerja"
 description: "Komparasi ballroom hotel Batam Center dan Harbour Bay untuk rapat kerja nasional: kapasitas, tinggi plafon, breakout, akses bus, dan biaya."
 publishDate: "2026-11-24"
 author: "Muhammad Zazuli"

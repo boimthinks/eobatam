@@ -1,6 +1,6 @@
 ---
-title: "5 Konsep Tema Gathering Unik untuk Perusahaan Manufaktur dan Galangan Kapal di Batam"
-description: "Ide tema corporate gathering untuk karyawan pabrik dan galangan kapal Batam, konsep nautikal, safe safe day, shift party, sampai backyard kampung, lengkap estimasi biaya."
+title: "5 Tema Gathering Unik untuk Perusahaan Manufaktur di Batam"
+description: "Ide tema corporate gathering untuk karyawan pabrik dan galangan kapal Batam: konsep nautikal, safety day, shift party, sampai backyard kampung, plus biaya."
 publishDate: "2026-11-21"
 author: "Muhammad Zazuli"
 category: "Gathering"

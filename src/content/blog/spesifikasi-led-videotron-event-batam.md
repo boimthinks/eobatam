@@ -1,6 +1,6 @@
 ---
-title: "Spesifikasi LED Videotron Indoor P2.6 vs Outdoor P3.9 untuk Event Batam"
-description: "Beda pixel pitch P2.6 dan P3.9, kebutuhan brightness nits, daya listrik, dan ukuran layar yang pas untuk event perusahaan di ballroom maupun pantai Batam. Konsultasi gratis."
+title: "Spesifikasi LED Videotron P2.6 vs P3.9 untuk Event Batam"
+description: "Beda pixel pitch P2.6 dan P3.9, kebutuhan brightness nits, daya listrik, dan ukuran layar untuk event perusahaan di ballroom maupun pantai Batam."
 publishDate: "2026-11-18"
 author: "Muhammad Zazuli"
 category: "Tips Event"

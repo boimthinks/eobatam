@@ -1,5 +1,5 @@
 ---
-title: "Panduan Estimasi Biaya Corporate Gathering di Batam 2026: Simulasi RAB dan Pemilihan Venue"
+title: "Estimasi Biaya Corporate Gathering Batam 2026: Simulasi RAB"
 description: "Rincian estimasi biaya paket gathering kantor di Batam per orang, panduan alokasi anggaran, dan tips memilih venue resort Nongsa hingga Batam Center."
 publishDate: "2026-10-20"
 author: "Muhammad Zazuli"

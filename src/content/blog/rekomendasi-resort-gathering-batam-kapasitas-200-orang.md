@@ -1,6 +1,6 @@
 ---
-title: "Rekomendasi Resort Terbaik di Batam untuk Company Gathering Kapasitas 200 Orang"
-description: "Daftar resort di Batam dengan fasilitas ballroom dan pantai privat yang mampu menampung rombongan 200 orang, lengkap dengan komparasi fasilitas, akses bus, dan tips logistik."
+title: "Resort Gathering Batam Kapasitas 200 Orang: Komparasi"
+description: "Daftar resort Batam dengan ballroom dan pantai privat untuk rombongan 200 orang, lengkap dengan komparasi fasilitas, akses bus, dan tips logistik."
 publishDate: "2026-10-27"
 author: "Muhammad Zazuli"
 category: "Venue"

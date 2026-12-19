@@ -1,5 +1,5 @@
 ---
-title: "Prosedur Lengkap Izin Keramaian Polresta Barelang dan Pajak Hiburan BPRD Batam untuk Event Perusahaan"
+title: "Izin Keramaian Polresta Barelang: Pajak Hiburan BPRD Batam"
 description: "Panduan legalitas penyelenggaraan event di Batam: alur pengurusan surat izin keramaian Satintelkam Polresta Barelang dan kepatuhan pajak daerah BPRD."
 publishDate: "2026-10-20"
 author: "Muhammad Zazuli"

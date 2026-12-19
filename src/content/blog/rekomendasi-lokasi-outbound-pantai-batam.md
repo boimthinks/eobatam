@@ -1,5 +1,5 @@
 ---
-title: "5 Rekomendasi Lokasi Outbound Pantai Terbaik di Nongsa dan Barelang Batam"
+title: "5 Rekomendasi Lokasi Outbound Pantai di Nongsa dan Barelang"
 description: "Pilihan spot outbound dan team building pantai di Batam dengan fasilitas terlengkap, pasir putih, akses mudah, dan mitigasi pasang surut air laut."
 publishDate: "2026-10-20"
 author: "Muhammad Zazuli"

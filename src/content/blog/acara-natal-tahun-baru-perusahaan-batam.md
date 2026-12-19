@@ -1,6 +1,6 @@
 ---
-title: "Event Organizer untuk Acara Natal & Tahun Baru Perusahaan di Batam: Panduan Perencanaan Akhir Tahun"
-description: "Panduan menyelenggarakan acara natal dan tahun baru perusahaan di Batam: timeline pemesanan venue, ide konsep, simulasi anggaran, dan tips menghindari keterisian venue akhir tahun."
+title: "Acara Natal dan Tahun Baru Perusahaan Batam: Panduan Lengkap"
+description: "Panduan acara natal dan tahun baru perusahaan di Batam: timeline pemesanan venue, ide konsep, simulasi anggaran, dan tips hindari puncak akhir tahun."
 publishDate: "2026-11-20"
 author: "Muhammad Zazuli"
 category: "Tips Event"
