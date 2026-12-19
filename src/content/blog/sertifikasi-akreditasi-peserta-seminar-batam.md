@@ -1,13 +1,13 @@
 ---
 title: "Sertifikat dan Akreditasi Peserta Seminar di Batam"
 description: "Panduan mengelola sertifikat dan akreditasi peserta seminar di Batam, dari data registrasi, nomor sertifikat, sampai distribusi dan arsip."
-publishDate: "2026-12-16"
+publishDate: "2026-12-20"
 author: "Muhammad Zazuli"
 category: "MICE"
 tags: ["sertifikat seminar batam", "akreditasi peserta seminar", "skp seminar", "registrasi peserta batam", "eo mice batam"]
 image: "/images/blog/sertifikasi-akreditasi-peserta-seminar-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa lama sertifikat seminar sebaiknya dikirim setelah acara?"
     a: "Untuk sertifikat digital, kirim dalam 3 sampai 7 hari kerja setelah acara. Untuk sertifikat cetak, siapkan 7 sampai 14 hari kerja karena perlu verifikasi kehadiran, pencetakan, dan pengiriman. Peserta yang menanyakan sertifikat pada hari H biasanya menerima jawaban tanggal, bukan janji kosong."
