@@ -1,13 +1,13 @@
 ---
 title: "Rekomendasi Hotel Transit dan Penginapan Kru Event Batam"
 description: "Panduan memilih hotel transit dan penginapan kru event di Batam, dari jarak ke venue, parkir truk, jam check-in, sampai pembagian kamar."
-publishDate: "2026-12-17"
+publishDate: "2026-12-21"
 author: "Muhammad Zazuli"
 category: "Venue"
 tags: ["hotel transit batam", "penginapan kru event", "akomodasi vendor event batam", "hotel batam center", "eo batam"]
 image: "/images/blog/hotel-transit-penginapan-vendor-event-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Apakah kru event perlu menginap di hotel yang sama dengan peserta?"
     a: "Sebaiknya tidak. Kru bekerja dengan jam berbeda, sering masuk tengah malam dan keluar sebelum sarapan. Menempatkan mereka di hotel yang sama dengan tamu VIP membuat keduanya saling terganggu. Cukup pilih hotel kru yang dekat dengan venue, bukan yang sama."
