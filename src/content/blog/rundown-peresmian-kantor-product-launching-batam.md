@@ -1,13 +1,13 @@
 ---
 title: "Rundown Peresmian Kantor Cabang dan Product Launching Batam"
 description: "Susunan acara peresmian kantor cabang dan peluncuran produk di Batam: durasi segmen, urutan protokol, blocking panggung, dan titik krusial yang sering molor."
-publishDate: "2026-12-18"
+publishDate: "2026-12-23"
 author: "Muhammad Zazuli"
 category: "MICE"
 tags: ["rundown peresmian kantor batam", "product launching batam", "grand opening kantor batam", "eo mice batam"]
 image: "/images/blog/rundown-peresmian-kantor-product-launching-batam.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Berapa durasi ideal acara peresmian kantor cabang?"
     a: "Sekitar 90 sampai 120 menit untuk segmen resmi, ditambah 30 menit ramah tamah. Kalau ada peluncuran produk, tambahkan 20 sampai 30 menit untuk demonstrasi dan sesi tanya jawab."
