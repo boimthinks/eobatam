@@ -1,13 +1,13 @@
 ---
 title: "Distribusi Daya Genset dan Panel Panggung Resort Nongsa"
 description: "Skema distribusi daya genset untuk panggung hiburan di resort Nongsa Batam: pembagian panel, jalur kabel, grounding, dan urutan nyala yang aman."
-publishDate: "2026-12-19"
+publishDate: "2026-12-23"
 author: "Muhammad Zazuli"
 category: "Tips Event"
 tags: ["distribusi daya panggung", "genset resort nongsa", "panel listrik event batam", "kelistrikan panggung"]
 image: "/images/blog/distribusi-daya-genset-panggung-resort-nongsa.webp"
 schemaType: "Article"
-draft: true
+draft: false
 faq:
   - q: "Mengapa panggung di resort sering butuh genset sendiri?"
     a: "Karena panel listrik resort umumnya dirancang untuk beban kamar, restoran, dan fasilitas umum, bukan untuk lampu panggung dan sound berdaya besar. Menarik daya besar dari panel resort bisa mengganggu operasional hotel dan memicu trip."
